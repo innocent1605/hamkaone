@@ -192,3 +192,5 @@ class _SettingsSheet extends StatelessWidget {
         ],
       );
 }
+
+// Dokumentasi: Halaman utama dashboard ringkasan data
