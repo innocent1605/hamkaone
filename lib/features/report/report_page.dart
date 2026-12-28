@@ -246,3 +246,5 @@ class _LogRow extends StatelessWidget {
     );
   }
 }
+
+// Dokumentasi: Halaman laporan keuangan dan grafik ringkasan
