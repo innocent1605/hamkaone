@@ -133,3 +133,5 @@ class _Segmented extends StatelessWidget {
     );
   }
 }
+
+// Dokumentasi: Halaman utama transaksi penjualan dan buyback
