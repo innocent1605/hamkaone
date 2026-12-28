@@ -6,7 +6,7 @@ import '../../core/utils/format.dart';
 import '../../core/utils/installment.dart';
 import '../../core/widgets/neu.dart';
 import '../../models/device.dart';
-
+// halaman kalkulator
 /// Dipakai semua role. Dibuka dari menu (Staf), Detail Produk (harga terisi
 /// otomatis), atau pintasan Beranda. Bunga diisi manual oleh masing-masing pengguna.
 class CalculatorPage extends StatefulWidget {
