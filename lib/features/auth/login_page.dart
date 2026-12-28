@@ -284,3 +284,5 @@ class _KeyButtonState extends State<_KeyButton> {
     );
   }
 }
+
+// Dokumentasi: Halaman autentikasi pengguna
